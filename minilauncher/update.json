@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "2.2.3",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minilauncher-2.2.3/MiniLauncher-2.2.3.apk",
-  "notes": "Widget de bienvenida, inicio de arranque, botones unificados y arreglos para Android nuevos."
+  "versionCode": 54,
+  "versionName": "2.2.4",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minilauncher-2.2.4/MiniLauncher-2.2.4.apk",
+  "notes": "- Widget de bienvenida más cómodo: los títulos usan dos renglones y las tarjetas se cambian deslizando de lado.\n\n- Nueva tarjeta «Grupos de íconos», con botón para crear uno.\n\n- La tarjeta de Stickers ahora tiene botón «Probar».\n\n- Los stickers de texto ya no tapan a los widgets de abajo: solo cuenta el área donde hay texto escrito."
 }
