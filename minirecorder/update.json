@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5.3",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minirecorder-1.5.3/MiniRecorder-1.5.3.apk",
-  "notes": "La notificación ahora tiene los mismos botones que la burbuja. Corregido un error al girar el teléfono antes de empezar a grabar."
+  "versionCode": 10,
+  "versionName": "1.5.4",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minirecorder-1.5.4/MiniRecorder-1.5.4.apk",
+  "notes": "Grabaciones más seguras ante cierres, aviso con el motivo si una grabación se interrumpe, menús y botones más compactos y acceso directo a Mostrar toques."
 }
