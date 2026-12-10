@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.6.1",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minigallery-0.6.1/MiniGallery-0.6.1.apk",
-  "notes": "Lo que sea de la SD ya sale marcado"
+  "versionCode": 11,
+  "versionName": "0.6.2",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minigallery-0.6.2/MiniGallery-0.6.2.apk",
+  "notes": "Búsqueda inteligente nueva: frases libres y etiquetas más precisas. Fecha de creación y modificación en Información. Favoritas marcadas con corazón. Corrección de la foto equivocada al volver a la app. Las fotos se vuelven a analizar una vez si tienes activo la busqueda inteligente."
 }
