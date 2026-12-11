@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "2.2.4",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minilauncher-2.2.4/MiniLauncher-2.2.4.apk",
-  "notes": "- Widget de bienvenida más cómodo: los títulos usan dos renglones y las tarjetas se cambian deslizando de lado.\n\n- Nueva tarjeta «Grupos de íconos», con botón para crear uno.\n\n- La tarjeta de Stickers ahora tiene botón «Probar».\n\n- Los stickers de texto ya no tapan a los widgets de abajo: solo cuenta el área donde hay texto escrito."
+  "versionCode": 55,
+  "versionName": "2.2.5",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minilauncher-2.2.5/MiniLauncher-2.2.5.apk",
+  "notes": "- Personalizar widget ahora va por grupos. \n\n- «Tamaño y espacio» en todos los widgets y posición del contenido.\n\n- Música: mostrar u ocultar el artista y la barra, portada redonda o un disco que gira.\n\n- Más opciones en los widgets.\n\n- Nuevos Minibugs."
 }
