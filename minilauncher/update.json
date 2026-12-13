@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "2.2.5",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minilauncher-2.2.5/MiniLauncher-2.2.5.apk",
-  "notes": "- Personalizar widget ahora va por grupos. \n\n- «Tamaño y espacio» en todos los widgets y posición del contenido.\n\n- Música: mostrar u ocultar el artista y la barra, portada redonda o un disco que gira.\n\n- Más opciones en los widgets.\n\n- Nuevos Minibugs."
+  "versionCode": 56,
+  "versionName": "2.2.6",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minilauncher-2.2.6/MiniLauncher-2.2.6.apk",
+  "notes": "- Stickers: ya quedan sobre las notas, y ya no sale como el que se quitó.\n\n- Stickers libres: con dos dedos se cambia el tamaño, se giran y se mueven.\n\n- Quitar el fondo mejorado.\n\n- «Retocar» al quitar el fondo disponible.\n\n- Íconos de apps: puedes dejarla sin fondo, con la forma de los íconos o cuadrada.\n\n- Íconos GIF: ya no salen invisibles cuando el GIF empieza con cuadros vacíos."
 }
