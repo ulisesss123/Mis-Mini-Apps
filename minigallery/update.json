@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "2.2.6",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minilauncher-2.2.6/MiniLauncher-2.2.6.apk",
-  "notes": "- Stickers: ya quedan sobre las notas, y ya no sale como el que se quitó.\n\n- Stickers libres: con dos dedos se cambia el tamaño, se giran y se mueven.\n\n- Quitar el fondo mejorado.\n\n- «Retocar» al quitar el fondo disponible.\n\n- Íconos de apps: puedes dejarla sin fondo, con la forma de los íconos o cuadrada.\n\n- Íconos GIF: ya no salen invisibles cuando el GIF empieza con cuadros vacíos."
+  "versionCode": 11,
+  "versionName": "0.6.2",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minigallery-0.6.2/MiniGallery-0.6.2.apk",
+  "notes": "Búsqueda inteligente nueva: frases libres y etiquetas más precisas. Fecha de creación y modificación en Información. Favoritas marcadas con corazón. Corrección de la foto equivocada al volver a la app. Las fotos se vuelven a analizar una vez si tienes activo la busqueda inteligente."
 }
