@@ -1,0 +1,49 @@
+{
+  "apps": [
+    {
+      "package": "com.minilauncher",
+      "update": "minilauncher/update.json",
+      "icon": "minilauncher/icono.png",
+      "screenshots": [],
+      "name": "Mini Launcher",
+      "summary": {
+        "es": "Pantalla de inicio ligera y personalizable",
+        "en": "Light, customizable home screen"
+      },
+      "description": {
+        "es": "• Páginas con su propio fondo de imagen o video\n• Widgets propios: reloj, clima, calendario, música y más\n• Gestos, carpetas y dock\n• Temas que puedes guardar, exportar e importar\n• Protector de carga y ambiente animado\n• Apps bloqueadas con PIN y modo concentración",
+        "en": "• Pages with their own image or video background\n• Built-in widgets: clock, weather, calendar, music and more\n• Gestures, folders and dock\n• Themes you can save, export and import\n• Charging screen and animated ambience\n• PIN-locked apps and focus mode"
+      }
+    },
+    {
+      "package": "com.minigallery.app",
+      "update": "minigallery/update.json",
+      "icon": "minigallery/icono.png",
+      "screenshots": [],
+      "name": "Mini Gallery",
+      "summary": {
+        "es": "Galería de fotos y videos con búsqueda y editor",
+        "en": "Photo and video gallery with search and editor"
+      },
+      "description": {
+        "es": "• Búsqueda de fotos, también por personas o texto\n• Álbumes, favoritas y papelera\n• Carpeta bloqueada con PIN, huella o rostro\n• Mover y copiar entre teléfono, SD y USB\n• Edición de fotos y videos\n• Quitar el fondo y copiar el texto de una foto",
+        "en": "• Photo search, including by people or text\n• Albums, favorites and trash\n• Locked folder with PIN, fingerprint or face\n• Move and copy between phone, SD card and USB\n• Photo and video editing\n• Remove the background or copy the text from a photo"
+      }
+    },
+    {
+      "package": "com.minirecorder.app",
+      "update": "minirecorder/update.json",
+      "icon": "minirecorder/icono.png",
+      "screenshots": [],
+      "name": "Mini Recorder",
+      "summary": {
+        "es": "Grabador de pantalla con editor de video",
+        "en": "Screen recorder with video editor"
+      },
+      "description": {
+        "es": "• Graba toda la pantalla o solo un área, a 30 o 60 fps\n• Audio interno y micrófono\n• Controles flotantes, pincel y facecam\n• Repetición instantánea de los últimos segundos o minutos\n• Editor con línea de tiempo, transiciones, textos, audio y zoom\n• Exporta video, GIF, audio o fotogramas",
+        "en": "• Record the full screen or just an area, at 30 or 60 fps\n• Internal audio and microphone\n• Floating controls, brush and facecam\n• Instant replay of the last seconds or minutes\n• Timeline editor with transitions, text, audio and zoom\n• Export video, GIF, audio or frames"
+      }
+    }
+  ]
+}
