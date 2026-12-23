@@ -1,1 +1,6 @@
-version
+{
+  "versionCode": 3,
+  "versionName": "3",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minipixelia-3/MiniPixelia-3.apk",
+  "notes": "Editor y convertidor de fotos, remueve fondos, convierte y comprime imagenes, dibuja sobre ellas y recortalas a diferentes proporciones."
+}
