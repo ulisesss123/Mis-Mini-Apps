@@ -59,6 +59,21 @@
         "es": "• Calculadora básica y científica\n• Conversiones con 318 unidades\n• Cálculo diferencial, integral y vectorial\n• Ecuaciones diferenciales\n• Formulario con 379 fórmulas y búsqueda\n• Graficadora, matrices y estadística\n• Para teléfonos y tabletas",
         "en": "• Basic and scientific calculator\n• Conversions with 318 units\n• Differential, integral and vector calculus\n• Differential equations\n• 379 searchable formulas\n• Graphing, matrices and statistics\n• For phones and tablets"
       }
+    },
+    {
+      "package": "com.ulises.minipixelia",
+      "update": "minipixelia/update.json",
+      "icon": "minipixelia/icono.png",
+      "screenshots": [],
+      "name": "Mini Pixelia",
+      "summary": {
+        "es": "Editor y convertidor de imágenes",
+        "en": "Image editor and converter"
+      },
+      "description": {
+        "es": "• Quita el fondo de tus fotos\n• Convierte y comprime imágenes\n• Exporta a PDF\n• Filtros y ajustes de color\n• Agrega textos y dibuja encima\n• Recorta en distintas proporciones",
+        "en": "• Remove the background from your photos\n• Convert and compress images\n• Export to PDF\n• Filters and color adjustments\n• Add text and draw on top\n• Crop to different aspect ratios"
+      }
     }
   ]
 }
