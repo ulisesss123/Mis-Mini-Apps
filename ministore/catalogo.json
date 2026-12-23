@@ -44,6 +44,21 @@
         "es": "• Graba toda la pantalla o solo un área, a 30 o 60 fps\n• Audio interno y micrófono\n• Controles flotantes, pincel y facecam\n• Repetición instantánea de los últimos segundos o minutos\n• Editor con línea de tiempo, transiciones, textos, audio y zoom\n• Exporta video, GIF, audio o fotogramas",
         "en": "• Record the full screen or just an area, at 30 or 60 fps\n• Internal audio and microphone\n• Floating controls, brush and facecam\n• Instant replay of the last seconds or minutes\n• Timeline editor with transitions, text, audio and zoom\n• Export video, GIF, audio or frames"
       }
+    },
+    {
+      "package": "mx.calculadora.cientifica",
+      "update": "minicalculadora/update.json",
+      "icon": "minicalculadora/icono.png",
+      "screenshots": [],
+      "name": "Mini Calculadora",
+      "summary": {
+        "es": "Calculadora científica con fórmulas y conversiones",
+        "en": "Scientific calculator with formulas and conversions"
+      },
+      "description": {
+        "es": "• Calculadora básica y científica\n• Conversiones con 318 unidades\n• Cálculo diferencial, integral y vectorial\n• Ecuaciones diferenciales\n• Formulario con 379 fórmulas y búsqueda\n• Graficadora, matrices y estadística\n• Para teléfonos y tabletas",
+        "en": "• Basic and scientific calculator\n• Conversions with 318 units\n• Differential, integral and vector calculus\n• Differential equations\n• 379 searchable formulas\n• Graphing, matrices and statistics\n• For phones and tablets"
+      }
     }
   ]
 }
