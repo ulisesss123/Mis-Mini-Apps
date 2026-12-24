@@ -4,7 +4,17 @@
       "package": "com.minilauncher",
       "update": "minilauncher/update.json",
       "icon": "minilauncher/icono.png",
-      "screenshots": [],
+      "screenshots": [
+        "minilauncher/es-01-portada.jpg",
+        "minilauncher/es-02-inicio.jpg",
+        "minilauncher/es-03-tus-apps-tus-reglas.jpg",
+        "minilauncher/es-04-cajon-de-apps.jpg",
+        "minilauncher/es-05-panel-de-volumen.jpg",
+        "minilauncher/es-06-todo-lo-que-puedes-cambiar.jpg",
+        "minilauncher/es-07-protector-de-carga.jpg",
+        "minilauncher/es-08-personalizar.jpg",
+        "minilauncher/es-09-ligero-de-verdad.jpg"
+      ],
       "name": "Mini Launcher",
       "summary": {
         "es": "Pantalla de inicio ligera y personalizable",
@@ -19,7 +29,16 @@
       "package": "com.minigallery.app",
       "update": "minigallery/update.json",
       "icon": "minigallery/icono.png",
-      "screenshots": [],
+      "screenshots": [
+        "minigallery/es-01-portada.jpg",
+        "minigallery/es-02-galeria.jpg",
+        "minigallery/es-03-busqueda.jpg",
+        "minigallery/es-04-carpeta-bloqueada.jpg",
+        "minigallery/es-05-editor.jpg",
+        "minigallery/es-06-todo-lo-que-puedes-hacer.jpg",
+        "minigallery/es-07-videos.jpg",
+        "minigallery/es-08-tus-fotos-contigo.jpg"
+      ],
       "name": "Mini Gallery",
       "summary": {
         "es": "Galería de fotos y videos con búsqueda y editor",
@@ -34,7 +53,17 @@
       "package": "com.minirecorder.app",
       "update": "minirecorder/update.json",
       "icon": "minirecorder/icono.png",
-      "screenshots": [],
+      "screenshots": [
+        "minirecorder/es-01-portada.jpg",
+        "minirecorder/es-02-controles.jpg",
+        "minirecorder/es-03-pincel.jpg",
+        "minirecorder/es-04-facecam.jpg",
+        "minirecorder/es-05-repeticion-instantanea.jpg",
+        "minirecorder/es-06-editor.jpg",
+        "minirecorder/es-07-todo-lo-que-puedes-hacer.jpg",
+        "minirecorder/es-08-grabar-un-area.jpg",
+        "minirecorder/es-09-a-salvo.jpg"
+      ],
       "name": "Mini Recorder",
       "summary": {
         "es": "Grabador de pantalla con editor de video",
@@ -49,7 +78,17 @@
       "package": "mx.calculadora.cientifica",
       "update": "minicalculadora/update.json",
       "icon": "minicalculadora/icono.png",
-      "screenshots": [],
+      "screenshots": [
+        "minicalculadora/es-01-portada.jpg",
+        "minicalculadora/es-02-calcula-y-convierte.jpg",
+        "minicalculadora/es-03-manten-presionado.jpg",
+        "minicalculadora/es-04-calculo-paso-a-paso.jpg",
+        "minicalculadora/es-05-graficadora.jpg",
+        "minicalculadora/es-06-todo-lo-que-puedes-resolver.jpg",
+        "minicalculadora/es-07-formulario.jpg",
+        "minicalculadora/es-08-colores.jpg",
+        "minicalculadora/es-09-en-todas-partes.jpg"
+      ],
       "name": "Mini Calculadora",
       "summary": {
         "es": "Calculadora científica con fórmulas y conversiones",
@@ -64,7 +103,13 @@
       "package": "com.ulises.minipixelia",
       "update": "minipixelia/update.json",
       "icon": "minipixelia/icono.png",
-      "screenshots": [],
+      "screenshots": [
+        "minipixelia/es-01-portada.jpg",
+        "minipixelia/es-02-quitar-fondo.jpg",
+        "minipixelia/es-03-vectorizar.jpg",
+        "minipixelia/es-04-filtros.jpg",
+        "minipixelia/es-05-convertidor.jpg"
+      ],
       "name": "Mini Pixelia",
       "summary": {
         "es": "Editor y convertidor de imágenes",
