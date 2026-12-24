@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "2.4.0",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minilauncher-2.4.0/MiniLauncher-2.4.0.apk",
-  "notes": "Soporte para tabletas y plegables.\n\nPanel de volumen: 6 tipos nuevos, con vista previa animada al elegir.\n\nDiseño más uniforme en menús y ventanas.\n\nCorrección de errores y optimización."
+  "versionCode": 61,
+  "versionName": "2.4.1",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minilauncher-2.4.1/MiniLauncher-2.4.1.apk",
+  "notes": "Nueva opción para mostrar Mini Launcher en el cajón de apps (Personalizar → Cajón de apps).\n\nSelector de tipo de barra de volumen.\n\nCorrección de errores y optimización."
 }
