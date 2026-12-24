@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.6.0",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minirecorder-1.6.0/MiniRecorder-1.6.0.apk",
-  "notes": "Editor renovado: proyectos, varios clips, transiciones, color, formatos, zoom, voz, animaciones y exportación con calidad a elegir."
+  "versionCode": 12,
+  "versionName": "1.6.1",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minirecorder-1.6.1/MiniRecorder-1.6.1.apk",
+  "notes": "Los textos, imágenes y audios que coinciden en el tiempo ahora van en filas separadas en el editor."
 }
