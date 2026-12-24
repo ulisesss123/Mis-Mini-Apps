@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.6.1",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minirecorder-1.6.1/MiniRecorder-1.6.1.apk",
-  "notes": "Los textos, imágenes y audios que coinciden en el tiempo ahora van en filas separadas en el editor.",
-  "notes_en": "Text, images and audio that overlap in time now go on separate rows in the editor."
+  "versionCode": 13,
+  "versionName": "1.6.2",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minirecorder-1.6.2/MiniRecorder-1.6.2.apk",
+  "notes": "Nuevo proyecto: empieza a editar con videos e imágenes del teléfono.\n\nSelecciona varias grabaciones en la galería y ábrelas juntas en el editor.\n\nAl girar el teléfono en el editor ya no se pierden los cambios.",
+  "notes_en": "New project: start editing with videos and images from your phone.\n\nSelect several recordings in the gallery and open them together in the editor.\n\nRotating the phone in the editor no longer loses your changes."
 }
