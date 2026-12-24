@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minicalculadora-1.1/MiniCalculadora-1.1.apk",
-  "notes": "Primera versión pública.\n\n• Calculadora básica y científica completa.\n• Conversiones con 318 unidades.\n• Cálculo diferencial, integral, vectorial y ecuaciones diferenciales.\n• Formulario con 379 fórmulas, filtros y búsqueda.\n• Graficadora, matrices, estadística e identidades trigonométricas.\n• Español e inglés, para teléfonos y tabletas."
+  "versionCode": 5,
+  "versionName": "1.2",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minicalculadora-1.2/MiniCalculadora-1.2.apk",
+  "notes": "Novedades:\n• Ancla conversiones en la calculadora: el resultado se convierte mientras escribes.\n• Mantén presionada una tecla con punto para ver más funciones, como sen⁻¹ o senh.\n• Elige el color de énfasis en Ajustes y ayuda.\n• Integrales, derivadas y sumatorias con casillas para llenar y variable a elegir.\n• Las integrales sin límites y las derivadas sin punto muestran el resultado simbólico.\n\nCorrecciones:\n• Algunas funciones con varios datos mostraban texto incorrecto.\n• Después de un resultado complejo, algunas funciones dejaban de calcular."
 }
