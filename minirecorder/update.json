@@ -2,5 +2,6 @@
   "versionCode": 12,
   "versionName": "1.6.1",
   "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minirecorder-1.6.1/MiniRecorder-1.6.1.apk",
-  "notes": "Los textos, imágenes y audios que coinciden en el tiempo ahora van en filas separadas en el editor."
+  "notes": "Los textos, imágenes y audios que coinciden en el tiempo ahora van en filas separadas en el editor.",
+  "notes_en": "Text, images and audio that overlap in time now go on separate rows in the editor."
 }
