@@ -4,6 +4,7 @@
       "package": "com.minilauncher",
       "update": "minilauncher/update.json",
       "icon": "minilauncher/icono.png",
+      "category": "personalization",
       "screenshots": [
         "minilauncher/es-01-portada.jpg",
         "minilauncher/es-02-inicio.jpg",
@@ -14,6 +15,17 @@
         "minilauncher/es-07-protector-de-carga.jpg",
         "minilauncher/es-08-personalizar.jpg",
         "minilauncher/es-09-ligero-de-verdad.jpg"
+      ],
+      "screenshots_en": [
+        "minilauncher/en-01-cover.jpg",
+        "minilauncher/en-02-home.jpg",
+        "minilauncher/en-03-your-apps-your-rules.jpg",
+        "minilauncher/en-04-app-drawer.jpg",
+        "minilauncher/en-05-volume-panel.jpg",
+        "minilauncher/en-06-everything-you-can-change.jpg",
+        "minilauncher/en-07-charging-screen.jpg",
+        "minilauncher/en-08-customize.jpg",
+        "minilauncher/en-09-truly-lightweight.jpg"
       ],
       "name": "Mini Launcher",
       "summary": {
@@ -29,6 +41,7 @@
       "package": "com.minigallery.app",
       "update": "minigallery/update.json",
       "icon": "minigallery/icono.png",
+      "category": "photography",
       "screenshots": [
         "minigallery/es-01-portada.jpg",
         "minigallery/es-02-galeria.jpg",
@@ -38,6 +51,16 @@
         "minigallery/es-06-todo-lo-que-puedes-hacer.jpg",
         "minigallery/es-07-videos.jpg",
         "minigallery/es-08-tus-fotos-contigo.jpg"
+      ],
+      "screenshots_en": [
+        "minigallery/en-01-cover.jpg",
+        "minigallery/en-02-gallery.jpg",
+        "minigallery/en-03-search.jpg",
+        "minigallery/en-04-locked-folder.jpg",
+        "minigallery/en-05-editor.jpg",
+        "minigallery/en-06-everything-you-can-do.jpg",
+        "minigallery/en-07-videos.jpg",
+        "minigallery/en-08-your-photos-stay-with-you.jpg"
       ],
       "name": "Mini Gallery",
       "summary": {
@@ -53,6 +76,7 @@
       "package": "com.minirecorder.app",
       "update": "minirecorder/update.json",
       "icon": "minirecorder/icono.png",
+      "category": "video",
       "screenshots": [
         "minirecorder/es-01-portada.jpg",
         "minirecorder/es-02-controles.jpg",
@@ -63,6 +87,17 @@
         "minirecorder/es-07-todo-lo-que-puedes-hacer.jpg",
         "minirecorder/es-08-grabar-un-area.jpg",
         "minirecorder/es-09-a-salvo.jpg"
+      ],
+      "screenshots_en": [
+        "minirecorder/en-01-cover.jpg",
+        "minirecorder/en-02-controls.jpg",
+        "minirecorder/en-03-brush.jpg",
+        "minirecorder/en-04-facecam.jpg",
+        "minirecorder/en-05-instant-replay.jpg",
+        "minirecorder/en-06-editor.jpg",
+        "minirecorder/en-07-everything-you-can-do.jpg",
+        "minirecorder/en-08-record-an-area.jpg",
+        "minirecorder/en-09-safe.jpg"
       ],
       "name": "Mini Recorder",
       "summary": {
@@ -78,6 +113,7 @@
       "package": "mx.calculadora.cientifica",
       "update": "minicalculadora/update.json",
       "icon": "minicalculadora/icono.png",
+      "category": "tools",
       "screenshots": [
         "minicalculadora/es-01-portada.jpg",
         "minicalculadora/es-02-calcula-y-convierte.jpg",
@@ -88,6 +124,17 @@
         "minicalculadora/es-07-formulario.jpg",
         "minicalculadora/es-08-colores.jpg",
         "minicalculadora/es-09-en-todas-partes.jpg"
+      ],
+      "screenshots_en": [
+        "minicalculadora/en-01-cover.jpg",
+        "minicalculadora/en-02-calculate-and-convert.jpg",
+        "minicalculadora/en-03-press-and-hold.jpg",
+        "minicalculadora/en-04-step-by-step-calculus.jpg",
+        "minicalculadora/en-05-graphing.jpg",
+        "minicalculadora/en-06-everything-you-can-solve.jpg",
+        "minicalculadora/en-07-formula-sheet.jpg",
+        "minicalculadora/en-08-colors.jpg",
+        "minicalculadora/en-09-anywhere.jpg"
       ],
       "name": "Mini Calculadora",
       "summary": {
@@ -103,12 +150,20 @@
       "package": "com.ulises.minipixelia",
       "update": "minipixelia/update.json",
       "icon": "minipixelia/icono.png",
+      "category": "photography",
       "screenshots": [
         "minipixelia/es-01-portada.jpg",
         "minipixelia/es-02-quitar-fondo.jpg",
         "minipixelia/es-03-vectorizar.jpg",
         "minipixelia/es-04-filtros.jpg",
         "minipixelia/es-05-convertidor.jpg"
+      ],
+      "screenshots_en": [
+        "minipixelia/en-01-cover.jpg",
+        "minipixelia/en-02-remove-background.jpg",
+        "minipixelia/en-03-vectorize.jpg",
+        "minipixelia/en-04-filters.jpg",
+        "minipixelia/en-05-converter.jpg"
       ],
       "name": "Mini Pixelia",
       "summary": {
