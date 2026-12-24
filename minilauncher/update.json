@@ -2,5 +2,6 @@
   "versionCode": 61,
   "versionName": "2.4.1",
   "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minilauncher-2.4.1/MiniLauncher-2.4.1.apk",
-  "notes": "Nueva opción para mostrar Mini Launcher en el cajón de apps (Personalizar → Cajón de apps).\n\nSelector de tipo de barra de volumen.\n\nCorrección de errores y optimización."
+  "notes": "Nueva opción para mostrar Mini Launcher en el cajón de apps (Personalizar → Cajón de apps).\n\nSelector de tipo de barra de volumen.\n\nCorrección de errores y optimización.",
+  "notes_en": "New option to show Mini Launcher in the app drawer (Customize → App drawer).\n\nVolume bar style selector.\n\nBug fixes and optimization."
 }
