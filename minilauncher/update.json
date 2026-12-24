@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "2.4.1",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minilauncher-2.4.1/MiniLauncher-2.4.1.apk",
-  "notes": "Nueva opción para mostrar Mini Launcher en el cajón de apps (Personalizar → Cajón de apps).\n\nSelector de tipo de barra de volumen.\n\nCorrección de errores y optimización.",
-  "notes_en": "New option to show Mini Launcher in the app drawer (Customize → App drawer).\n\nVolume bar style selector.\n\nBug fixes and optimization."
+  "versionCode": 62,
+  "versionName": "2.4.2",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minilauncher-2.4.2/MiniLauncher-2.4.2.apk",
+  "notes": "Perillas del panel de volumen: ya no se enciman, se giran con el dedo y el grosor cambia el anillo.\n\nLas barras de relleno, agua, segmentos y puntos muestran cada paso del volumen.\n\nCorrección de errores y optimización.",
+  "notes_en": "Volume panel knobs: no longer overlap, turn with your finger, and the thickness setting changes the ring.\n\nFill, water, segment and dot bars show every volume step.\n\nBug fixes and optimization."
 }
