@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.1.0",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minigallery-1.1.0/MiniGallery-1.1.0.apk",
-  "notes": "Filtro Todo / Fotos / Videos en la Galería, carpetas y álbumes",
-  "notes_en": "All / Photos / Videos filter in the Gallery, folders and albums"
+  "versionCode": 15,
+  "versionName": "1.1.1",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minigallery-1.1.1/MiniGallery-1.1.1.apk",
+  "notes": "Las etiquetas de la búsqueda inteligente y las novedades se muestran en el idioma de la app.",
+  "notes_en": "Smart search labels and update notes are shown in the app's language."
 }
