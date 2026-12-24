@@ -1,6 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/ministore-1.0.0/MiniStore-1.0.0.apk",
-  "notes": "¡Primera versión de Mini Store! Todas mis apps en un solo lugar."
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/ministore-1.1.0/MiniStore-1.1.0.apk",
+  "notes": "Nueva barra con Inicio, Categorías y Actualizaciones.\n\nTienda e información de las apps en español o inglés.\n\nCapturas más cómodas: desliza o usa las flechas.",
+  "notes_en": "New bar with Home, Categories and Updates.\n\nStore and app information in English or Spanish.\n\nEasier screenshots: swipe or use the arrows."
 }
