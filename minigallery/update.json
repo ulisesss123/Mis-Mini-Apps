@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.0",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minigallery-1.0.0/MiniGallery-1.0.0.apk",
-  "notes": "Mover/Copiar a cualquier carpeta\nBotón Deshacer en los avisos\nVelocidad de video hasta 3×\nFps en la info\nCorrección de errores"
+  "versionCode": 14,
+  "versionName": "1.1.0",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minigallery-1.1.0/MiniGallery-1.1.0.apk",
+  "notes": "Filtro Todo / Fotos / Videos en la Galería, carpetas y álbumes"
 }
