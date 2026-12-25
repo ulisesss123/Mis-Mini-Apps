@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minicalculadora-1.3/MiniCalculadora-1.3.apk",
-  "notes": "Elige el color de cada gráfica.\n\nGuarda o comparte la gráfica como imagen, con o sin los puntos.\n\nExporta la tabla de valores y los puntos del análisis a Excel o CSV, o cópialos.\n\nLa calculadora muestra resultados mucho más grandes y avisa mientras escribes si se pasa del límite.\n\nConversiones más simples: un solo selector de categoría, en orden alfabético.",
-  "notes_en": "Choose the color of each graph.\n\nSave or share the graph as an image, with or without the points.\n\nExport the table of values and the analysis points to Excel or CSV, or copy them.\n\nThe calculator shows much larger results and warns you as you type if the limit is exceeded.\n\nSimpler conversions: a single category selector, in alphabetical order."
+  "versionCode": 7,
+  "versionName": "1.3.1",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minicalculadora-1.3.1/MiniCalculadora-1.3.1.apk",
+  "notes": "Formulario: elige la unidad de cada dato y del resultado; la app convierte y te muestra cómo lo hizo.\n\nGuarda como imagen las gráficas de ecuaciones, estadística, cálculo y ecuaciones diferenciales.\n\nConfirmación clara al guardar una imagen, un Excel o un CSV.\n\nSe corrigió una etiqueta en la fórmula de elevación del punto de ebullición.",
+  "notes_en": "Formula sheet: choose the unit of each value and of the result; the app converts it and shows you how.\n\nSave graphs from equations, statistics, calculus and differential equations as images.\n\nClear confirmation when you save an image, an Excel file or a CSV.\n\nFixed a label in the boiling point elevation formula."
 }
