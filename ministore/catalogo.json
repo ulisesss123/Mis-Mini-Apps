@@ -211,6 +211,43 @@
         "es": "• Temas, colores, imagen de fondo y transparencias\n• Variedad de formas de tecla, tipos de letra y animaciones\n• Escritura por gestos\n• Sugerencias, autocorrector y resaltado de errores\n• Historial del portapapeles\n• Modo una mano, teclado dividido y altura ajustable",
         "en": "• Themes, colors, background image and transparency\n• Variety of key shapes, fonts and animations\n• Gesture typing\n• Suggestions, autocorrect and error highlighting\n• Clipboard history\n• One-handed mode, split keyboard and adjustable height"
       }
+    },
+    {
+      "package": "com.miniorquesta.app",
+      "update": "miniorquesta/update.json",
+      "icon": "miniorquesta/icono.png",
+      "category": "music",
+      "screenshots": [
+        "miniorquesta/es-01-portada.jpg",
+        "miniorquesta/es-02-sonido-real.jpg",
+        "miniorquesta/es-03-guitarra.jpg",
+        "miniorquesta/es-04-bateria.jpg",
+        "miniorquesta/es-05-estilos.jpg",
+        "miniorquesta/es-06-aprende.jpg",
+        "miniorquesta/es-07-graba.jpg",
+        "miniorquesta/es-08-tableta.jpg",
+        "miniorquesta/es-09-lista-para-tocar.jpg"
+      ],
+      "screenshots_en": [
+        "miniorquesta/en-01-cover.jpg",
+        "miniorquesta/en-02-real-sound.jpg",
+        "miniorquesta/en-03-guitar.jpg",
+        "miniorquesta/en-04-drums.jpg",
+        "miniorquesta/en-05-styles.jpg",
+        "miniorquesta/en-06-learn.jpg",
+        "miniorquesta/en-07-record.jpg",
+        "miniorquesta/en-08-tablet.jpg",
+        "miniorquesta/en-09-ready-to-play.jpg"
+      ],
+      "name": "Mini Orquesta",
+      "summary": {
+        "es": "Ocho instrumentos con sonido real para tocar y aprender",
+        "en": "Eight real-sounding instruments to play and learn"
+      },
+      "description": {
+        "es": "• Piano, guitarra, batería, bajo, violín, xilófono, ukulele y arpa\n• Sonidos grabados de instrumentos reales y multitáctil\n• Varios estilos por instrumento, o crea el tuyo con tus colores\n• Aprende canciones en modo práctica o a tiempo, con marcadores\n• Graba lo que tocas, compártelo o guárdalo en tu música\n• Metrónomo, modo claro y oscuro, y adaptada a tabletas",
+        "en": "• Piano, guitar, drums, bass, violin, xylophone, ukulele and harp\n• Recorded sounds from real instruments and multitouch\n• Several styles per instrument, or make your own with your colors\n• Learn songs in practice mode or in time, with markers\n• Record what you play, share it or save it to your music\n• Metronome, light and dark mode, and tablet support"
+      }
     }
   ]
 }
