@@ -174,6 +174,43 @@
         "es": "• Quita el fondo de tus fotos\n• Convierte y comprime imágenes\n• Exporta a PDF\n• Filtros y ajustes de color\n• Agrega textos y dibuja encima\n• Recorta en distintas proporciones",
         "en": "• Remove the background from your photos\n• Convert and compress images\n• Export to PDF\n• Filters and color adjustments\n• Add text and draw on top\n• Crop to different aspect ratios"
       }
+    },
+    {
+      "package": "com.miniapps.keystyle",
+      "update": "minikeystyle/update.json",
+      "icon": "minikeystyle/icono.png",
+      "category": "personalization",
+      "screenshots": [
+        "minikeystyle/es-01-portada.jpg",
+        "minikeystyle/es-02-temas.jpg",
+        "minikeystyle/es-03-imagen-de-fondo.jpg",
+        "minikeystyle/es-04-formas-de-tecla.jpg",
+        "minikeystyle/es-05-escritura-por-gestos.jpg",
+        "minikeystyle/es-06-sugerencias.jpg",
+        "minikeystyle/es-07-portapapeles.jpg",
+        "minikeystyle/es-08-se-adapta-a-ti.jpg",
+        "minikeystyle/es-09-listo-para-escribir.jpg"
+      ],
+      "screenshots_en": [
+        "minikeystyle/en-01-cover.jpg",
+        "minikeystyle/en-02-themes.jpg",
+        "minikeystyle/en-03-background-image.jpg",
+        "minikeystyle/en-04-key-shapes.jpg",
+        "minikeystyle/en-05-gesture-typing.jpg",
+        "minikeystyle/en-06-suggestions.jpg",
+        "minikeystyle/en-07-clipboard.jpg",
+        "minikeystyle/en-08-fits-your-hand.jpg",
+        "minikeystyle/en-09-ready-to-type.jpg"
+      ],
+      "name": "Mini KeyStyle",
+      "summary": {
+        "es": "Teclado personalizable con gestos y autocorrector",
+        "en": "Customizable keyboard with gestures and autocorrect"
+      },
+      "description": {
+        "es": "• Temas, colores, imagen de fondo y transparencias\n• Variedad de formas de tecla, tipos de letra y animaciones\n• Escritura por gestos\n• Sugerencias, autocorrector y resaltado de errores\n• Historial del portapapeles\n• Modo una mano, teclado dividido y altura ajustable",
+        "en": "• Themes, colors, background image and transparency\n• Variety of key shapes, fonts and animations\n• Gesture typing\n• Suggestions, autocorrect and error highlighting\n• Clipboard history\n• One-handed mode, split keyboard and adjustable height"
+      }
     }
   ]
 }
