@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minicamcast-1.0.0/MiniCamCast-1.0.0.apk",
+  "notes": "Usa la cámara trasera o frontal del teléfono como webcam en la PC, por Wi-Fi o USB.\n\nFunciona con el programa Mini CamCast para Windows 11, en Zoom, Meet, Teams, Discord, OBS y otras apps.\n\nLa PC encuentra el teléfono sola en la red Wi-Fi; también muestra su dirección para escribirla a mano.\n\nResolución de 480p, 720p o 1080p, a 15, 24, 30 o 60 fps, con tres niveles de calidad.\n\nSigue transmitiendo con la pantalla apagada, con una notificación para detenerla.\n\nOrientación automática o fija, imagen en espejo, linterna y zoom.\n\nEn español e inglés.",
+  "notes_en": "Use your phone's back or front camera as a webcam on your PC, over Wi-Fi or USB.\n\nWorks with the Mini CamCast program for Windows 11, in Zoom, Meet, Teams, Discord, OBS and other apps.\n\nYour PC finds the phone automatically on the Wi-Fi network; the app also shows its address so you can type it in.\n\n480p, 720p or 1080p resolution at 15, 24, 30 or 60 fps, with three quality levels.\n\nKeeps streaming with the screen off, with a notification to stop it.\n\nAutomatic or fixed orientation, mirror image, flashlight and zoom.\n\nIn Spanish and English."
+}
