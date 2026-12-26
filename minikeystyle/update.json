@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minikeystyle-1.0.1/MiniKeyStyle-1.0.1.apk",
-  "notes": "Ajustes organizados por categorías, con buscador.\n\nPredicción de palabras para continuar la frase.\n\nBarra de accesos rápidos personalizable: cambia el orden u oculta botones.\n\nEl campo de prueba ya no queda tapado por el teclado.",
-  "notes_en": "Settings organized by category, with search.\n\nWord prediction to continue your sentence.\n\nCustomizable quick access bar: change the order or hide buttons.\n\nThe test field is no longer covered by the keyboard."
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minikeystyle-1.0.2/MiniKeyStyle-1.0.2.apk",
+  "notes": "Se quitó la barra que tapaba la parte de arriba de las pantallas.\n\nEl teclado ya no se abre solo al entrar a la app.\n\nMejor ajuste a la barra de estado, la cámara y la barra de gestos o botones.\n\nLa barra de navegación bajo el teclado toma el color del teclado.",
+  "notes_en": "Removed the bar that covered the top of the screens.\n\nThe keyboard no longer opens by itself when you open the app.\n\nBetter fit around the status bar, camera and gesture or button bar.\n\nThe navigation bar below the keyboard now matches the keyboard color."
 }
