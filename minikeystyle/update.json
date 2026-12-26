@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minikeystyle-1.0.0/MiniKeyStyle-1.0.0.apk",
-  "notes": "Teclado personalizable con temas, colores, imagen de fondo y transparencias.\n\nVariedad de formas de tecla, tipos de letra y animaciones al pulsar.\n\nEscritura por gestos.\n\nSugerencias, autocorrector y resaltado de errores en español e inglés.\n\nPredicción de la siguiente palabra y diccionario personal.\n\nHistorial del portapapeles.\n\nModo una mano, teclado dividido y altura ajustable.\n\nVibración y sonido configurables.\n\nApp disponible en español e inglés.",
-  "notes_en": "Customizable keyboard with themes, colors, background image and transparency.\n\nVariety of key shapes, fonts and key press animations.\n\nGesture typing.\n\nSuggestions, autocorrect and error highlighting in Spanish and English.\n\nNext-word prediction and personal dictionary.\n\nClipboard history.\n\nOne-handed mode, split keyboard and adjustable height.\n\nCustomizable vibration and sound.\n\nApp available in Spanish and English."
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minikeystyle-1.0.1/MiniKeyStyle-1.0.1.apk",
+  "notes": "Ajustes organizados por categorías, con buscador.\n\nPredicción de palabras para continuar la frase.\n\nBarra de accesos rápidos personalizable: cambia el orden u oculta botones.\n\nEl campo de prueba ya no queda tapado por el teclado.",
+  "notes_en": "Settings organized by category, with search.\n\nWord prediction to continue your sentence.\n\nCustomizable quick access bar: change the order or hide buttons.\n\nThe test field is no longer covered by the keyboard."
 }
