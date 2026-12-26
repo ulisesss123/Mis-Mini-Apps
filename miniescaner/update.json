@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/miniescaner-1.0.0/MiniEscaner-1.0.0.apk",
+  "notes": "Lee códigos QR y de barras con la cámara o desde una imagen, sin internet.\n\nLinterna y zoom para leer códigos pequeños o con poca luz.\n\nAl leer un código te ofrece qué hacer: abrir el enlace, conectarte a la Wi-Fi, guardar el contacto, llamar, enviar un correo y más.\n\nHistorial de los códigos escaneados.\n\nCrea códigos QR de texto, enlaces y redes Wi-Fi, y guárdalos o compártelos.\n\nEscanea documentos: recorta y endereza la hoja, aplica filtros y quita sombras.\n\nGuarda tus documentos en PDF o JPG y ábrelos, compártelos o renómbralos desde la lista.",
+  "notes_en": "Reads QR codes and barcodes with the camera or from an image, offline.\n\nFlashlight and zoom to read small codes or in low light.\n\nWhen you read a code it offers what to do: open the link, join the Wi-Fi, save the contact, call, send an email and more.\n\nHistory of scanned codes.\n\nCreate QR codes from text, links and Wi-Fi networks, and save or share them.\n\nScan documents: it crops and straightens the page, applies filters and removes shadows.\n\nSave your documents as PDF or JPG and open, share or rename them from the list."
+}
