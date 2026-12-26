@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.3.1",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minicalculadora-1.3.1/MiniCalculadora-1.3.1.apk",
-  "notes": "Formulario: elige la unidad de cada dato y del resultado; la app convierte y te muestra cómo lo hizo.\n\nGuarda como imagen las gráficas de ecuaciones, estadística, cálculo y ecuaciones diferenciales.\n\nConfirmación clara al guardar una imagen, un Excel o un CSV.\n\nSe corrigió una etiqueta en la fórmula de elevación del punto de ebullición.",
-  "notes_en": "Formula sheet: choose the unit of each value and of the result; the app converts it and shows you how.\n\nSave graphs from equations, statistics, calculus and differential equations as images.\n\nClear confirmation when you save an image, an Excel file or a CSV.\n\nFixed a label in the boiling point elevation formula."
+  "versionCode": 8,
+  "versionName": "1.3.2",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minicalculadora-1.3.2/MiniCalculadora-1.3.2.apk",
+  "notes": "Pega números y operaciones con el botón Pegar o al mantener presionada la pantalla.\n\nLa app recuerda lo que escribes en la calculadora, las herramientas y las fórmulas al cerrarla.\n\nDeshacer después de borrar una operación, una gráfica o el historial.\n\nLos ejemplos ahora se ven en gris y desaparecen al escribir.\n\nCopia el resultado de una fórmula o úsalo en la calculadora.\n\nLa búsqueda perdona faltas de ortografía y acepta fórmulas como F=ma.\n\nNuevo buscador en el menú.\n\nExporta a Excel o CSV las tablas de estadística y de las demás herramientas.\n\nLos botones de la gráfica ya no tapan la curva.\n\nBorra operaciones del historial una por una.",
+  "notes_en": "Paste numbers and expressions with the Paste button or by pressing and holding the display.\n\nThe app remembers what you type in the calculator, tools and formulas when you close it.\n\nUndo after deleting an expression, a graph or the history.\n\nExamples now appear in gray and disappear when you type.\n\nCopy the result of a formula or use it in the calculator.\n\nSearch tolerates typos and accepts formulas such as F=ma.\n\nNew search box in the menu.\n\nExport tables from statistics and the other tools to Excel or CSV.\n\nGraph buttons no longer cover the curve.\n\nDelete history entries one by one."
 }
