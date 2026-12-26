@@ -33,8 +33,8 @@
         "en": "Light, customizable home screen"
       },
       "description": {
-        "es": "• Páginas con su propio fondo de imagen o video\n• Widgets propios: reloj, clima, calendario, música y más\n• Gestos, carpetas y dock\n• Temas que puedes guardar, exportar e importar\n• Protector de carga y ambiente animado\n• Apps bloqueadas con PIN y modo concentración",
-        "en": "• Pages with their own image or video background\n• Built-in widgets: clock, weather, calendar, music and more\n• Gestures, folders and dock\n• Themes you can save, export and import\n• Charging screen and animated ambience\n• PIN-locked apps and focus mode"
+        "es": "• Páginas con su propio fondo de imagen o video\n• Widgets propios: reloj, clima, calendario, música y más\n• Gestos, carpetas y dock\n• Panel de volumen con varios estilos\n• Temas que puedes guardar, exportar e importar\n• Protector de carga y ambiente animado\n• Apps bloqueadas con PIN y modo concentración",
+        "en": "• Pages with their own image or video background\n• Built-in widgets: clock, weather, calendar, music and more\n• Gestures, folders and dock\n• Volume panel with several styles\n• Themes you can save, export and import\n• Charging screen and animated ambience\n• PIN-locked apps and focus mode"
       }
     },
     {
@@ -105,8 +105,8 @@
         "en": "Screen recorder with video editor"
       },
       "description": {
-        "es": "• Graba toda la pantalla o solo un área, a 30 o 60 fps\n• Audio interno y micrófono\n• Controles flotantes, pincel y facecam\n• Repetición instantánea de los últimos segundos o minutos\n• Editor con línea de tiempo, transiciones, textos, audio y zoom\n• Exporta video, GIF, audio o fotogramas",
-        "en": "• Record the full screen or just an area, at 30 or 60 fps\n• Internal audio and microphone\n• Floating controls, brush and facecam\n• Instant replay of the last seconds or minutes\n• Timeline editor with transitions, text, audio and zoom\n• Export video, GIF, audio or frames"
+        "es": "• Graba toda la pantalla o solo un área, a 30 o 60 fps\n• Audio interno y micrófono\n• Controles flotantes, pincel y facecam\n• Repetición instantánea de los últimos segundos o minutos\n• Edita tus grabaciones o videos e imágenes del teléfono, solos o juntos\n• Editor con línea de tiempo, transiciones, textos, audio y zoom\n• Exporta video, GIF, audio o fotogramas",
+        "en": "• Record the full screen or just an area, at 30 or 60 fps\n• Internal audio and microphone\n• Floating controls, brush and facecam\n• Instant replay of the last seconds or minutes\n• Edit your recordings or videos and images from your phone, alone or together\n• Timeline editor with transitions, text, audio and zoom\n• Export video, GIF, audio or frames"
       }
     },
     {
@@ -142,8 +142,8 @@
         "en": "Scientific calculator with formulas and conversions"
       },
       "description": {
-        "es": "• Calculadora básica y científica\n• Conversiones con 318 unidades\n• Cálculo diferencial, integral y vectorial\n• Ecuaciones diferenciales\n• Formulario con 379 fórmulas y búsqueda\n• Graficadora, matrices y estadística\n• Para teléfonos y tabletas",
-        "en": "• Basic and scientific calculator\n• Conversions with 318 units\n• Differential, integral and vector calculus\n• Differential equations\n• 379 searchable formulas\n• Graphing, matrices and statistics\n• For phones and tablets"
+        "es": "• Calculadora básica y científica\n• Conversiones con 318 unidades\n• Cálculo diferencial, integral y vectorial\n• Ecuaciones diferenciales\n• Formulario con 379 fórmulas, búsqueda y unidades a elegir\n• Graficadora, matrices y estadística\n• Guarda gráficas como imagen y tablas en Excel o CSV\n• Para teléfonos y tabletas",
+        "en": "• Basic and scientific calculator\n• Conversions with 318 units\n• Differential, integral and vector calculus\n• Differential equations\n• 379 searchable formulas with units of your choice\n• Graphing, matrices and statistics\n• Save graphs as images and tables to Excel or CSV\n• For phones and tablets"
       }
     },
     {
@@ -156,14 +156,16 @@
         "minipixelia/es-02-quitar-fondo.jpg",
         "minipixelia/es-03-vectorizar.jpg",
         "minipixelia/es-04-filtros.jpg",
-        "minipixelia/es-05-convertidor.jpg"
+        "minipixelia/es-05-convertidor.jpg",
+        "minipixelia/es-06-varias-imagenes.jpg"
       ],
       "screenshots_en": [
         "minipixelia/en-01-cover.jpg",
         "minipixelia/en-02-remove-background.jpg",
         "minipixelia/en-03-vectorize.jpg",
         "minipixelia/en-04-filters.jpg",
-        "minipixelia/en-05-converter.jpg"
+        "minipixelia/en-05-converter.jpg",
+        "minipixelia/en-06-multiple-images.jpg"
       ],
       "name": "Mini Pixelia",
       "summary": {
@@ -171,8 +173,8 @@
         "en": "Image editor and converter"
       },
       "description": {
-        "es": "• Quita el fondo de tus fotos\n• Convierte y comprime imágenes\n• Exporta a PDF\n• Filtros y ajustes de color\n• Agrega textos y dibuja encima\n• Recorta en distintas proporciones",
-        "en": "• Remove the background from your photos\n• Convert and compress images\n• Export to PDF\n• Filters and color adjustments\n• Add text and draw on top\n• Crop to different aspect ratios"
+        "es": "• Quita el fondo de tus fotos\n• Edita hasta 30 imágenes juntas y aplica los cambios a todas\n• Convierte y comprime imágenes\n• Crea un PDF con una o varias imágenes\n• Vectoriza logos, ilustraciones y fotos a SVG\n• Filtros con intensidad y ajustes de color\n• Agrega textos y dibuja encima\n• Recorta en distintas proporciones",
+        "en": "• Remove the background from your photos\n• Edit up to 30 images together and apply changes to all of them\n• Convert and compress images\n• Create a PDF from one or more images\n• Vectorize logos, illustrations and photos to SVG\n• Filters with adjustable intensity and color adjustments\n• Add text and draw on top\n• Crop to different aspect ratios"
       }
     },
     {
@@ -189,7 +191,8 @@
         "minikeystyle/es-06-sugerencias.jpg",
         "minikeystyle/es-07-portapapeles.jpg",
         "minikeystyle/es-08-se-adapta-a-ti.jpg",
-        "minikeystyle/es-09-listo-para-escribir.jpg"
+        "minikeystyle/es-09-todo-en-su-lugar.jpg",
+        "minikeystyle/es-10-listo-para-escribir.jpg"
       ],
       "screenshots_en": [
         "minikeystyle/en-01-cover.jpg",
@@ -200,7 +203,8 @@
         "minikeystyle/en-06-suggestions.jpg",
         "minikeystyle/en-07-clipboard.jpg",
         "minikeystyle/en-08-fits-your-hand.jpg",
-        "minikeystyle/en-09-ready-to-type.jpg"
+        "minikeystyle/en-09-everything-in-its-place.jpg",
+        "minikeystyle/en-10-ready-to-type.jpg"
       ],
       "name": "Mini KeyStyle",
       "summary": {
@@ -208,8 +212,8 @@
         "en": "Customizable keyboard with gestures and autocorrect"
       },
       "description": {
-        "es": "• Temas, colores, imagen de fondo y transparencias\n• Variedad de formas de tecla, tipos de letra y animaciones\n• Escritura por gestos\n• Sugerencias, autocorrector y resaltado de errores\n• Historial del portapapeles\n• Modo una mano, teclado dividido y altura ajustable",
-        "en": "• Themes, colors, background image and transparency\n• Variety of key shapes, fonts and animations\n• Gesture typing\n• Suggestions, autocorrect and error highlighting\n• Clipboard history\n• One-handed mode, split keyboard and adjustable height"
+        "es": "• Temas, colores, imagen de fondo y transparencias\n• Variedad de formas de tecla, tipos de letra y animaciones\n• Escritura por gestos\n• Sugerencias, autocorrector y resaltado de errores\n• Predicción de palabras para continuar la frase\n• Barra de accesos rápidos personalizable\n• Historial del portapapeles\n• Modo una mano, teclado dividido y altura ajustable",
+        "en": "• Themes, colors, background image and transparency\n• Variety of key shapes, fonts and animations\n• Gesture typing\n• Suggestions, autocorrect and error highlighting\n• Word prediction to continue your sentence\n• Customizable quick access bar\n• Clipboard history\n• One-handed mode, split keyboard and adjustable height"
       }
     },
     {
@@ -247,6 +251,71 @@
       "description": {
         "es": "• Piano, guitarra, batería, bajo, violín, xilófono, ukulele y arpa\n• Sonidos grabados de instrumentos reales y multitáctil\n• Varios estilos por instrumento, o crea el tuyo con tus colores\n• Aprende canciones en modo práctica o a tiempo, con marcadores\n• Graba lo que tocas, compártelo o guárdalo en tu música\n• Metrónomo, modo claro y oscuro, y adaptada a tabletas",
         "en": "• Piano, guitar, drums, bass, violin, xylophone, ukulele and harp\n• Recorded sounds from real instruments and multitouch\n• Several styles per instrument, or make your own with your colors\n• Learn songs in practice mode or in time, with markers\n• Record what you play, share it or save it to your music\n• Metronome, light and dark mode, and tablet support"
+      }
+    },
+    {
+      "package": "com.miniapps.escaner",
+      "update": "miniescaner/update.json",
+      "icon": "miniescaner/icono.png",
+      "category": "tools",
+      "screenshots": [
+        "miniescaner/es-01-portada.jpg",
+        "miniescaner/es-02-un-toque.jpg",
+        "miniescaner/es-03-historial.jpg",
+        "miniescaner/es-04-crear.jpg",
+        "miniescaner/es-05-documentos.jpg",
+        "miniescaner/es-06-pdf-o-jpg.jpg"
+      ],
+      "screenshots_en": [
+        "miniescaner/en-01-cover.jpg",
+        "miniescaner/en-02-one-tap.jpg",
+        "miniescaner/en-03-history.jpg",
+        "miniescaner/en-04-create.jpg",
+        "miniescaner/en-05-documents.jpg",
+        "miniescaner/en-06-pdf-or-jpg.jpg"
+      ],
+      "name": {
+        "es": "Mini Escáner",
+        "en": "Mini Scanner"
+      },
+      "summary": {
+        "es": "Lector de códigos QR y escáner de documentos",
+        "en": "QR code reader and document scanner"
+      },
+      "description": {
+        "es": "• Lee códigos QR y de barras con la cámara o desde una imagen, sin internet\n• Abre enlaces, conéctate a la Wi-Fi, guarda contactos y más\n• Linterna, zoom e historial de códigos\n• Crea códigos QR de texto, enlaces y redes Wi-Fi\n• Escanea documentos: recorta, endereza, aplica filtros y quita sombras\n• Guarda y comparte en PDF o JPG",
+        "en": "• Read QR codes and barcodes with the camera or from an image, offline\n• Open links, join Wi-Fi networks, save contacts and more\n• Flashlight, zoom and code history\n• Create QR codes from text, links and Wi-Fi networks\n• Scan documents: crop, straighten, apply filters and remove shadows\n• Save and share as PDF or JPG"
+      }
+    },
+    {
+      "package": "com.miniapps.camcast",
+      "update": "minicamcast/update.json",
+      "icon": "minicamcast/icono.png",
+      "category": "video",
+      "screenshots": [
+        "minicamcast/es-01-portada.jpg",
+        "minicamcast/es-02-conectate.jpg",
+        "minicamcast/es-03-calidad.jpg",
+        "minicamcast/es-04-frontal-o-trasera.jpg",
+        "minicamcast/es-05-pantalla-apagada.jpg",
+        "minicamcast/es-06-videollamadas.jpg"
+      ],
+      "screenshots_en": [
+        "minicamcast/en-01-cover.jpg",
+        "minicamcast/en-02-connect.jpg",
+        "minicamcast/en-03-quality.jpg",
+        "minicamcast/en-04-front-or-back.jpg",
+        "minicamcast/en-05-screen-off.jpg",
+        "minicamcast/en-06-video-calls.jpg"
+      ],
+      "name": "Mini CamCast",
+      "summary": {
+        "es": "Usa tu teléfono como webcam en la PC",
+        "en": "Use your phone as a webcam on your PC"
+      },
+      "description": {
+        "es": "• Cámara trasera o frontal, por Wi-Fi o USB\n• Funciona en Zoom, Meet, Teams, Discord, OBS y otras apps\n• La PC encuentra el teléfono sola en la red Wi-Fi\n• Hasta 1080p y 60 fps, con tres niveles de calidad\n• Sigue transmitiendo con la pantalla apagada\n• Orientación, imagen en espejo, linterna y zoom\n• Requiere el programa Mini CamCast para Windows 11\n\nDescarga la aplicación para PC desde aquí: ",
+        "en": "• Back or front camera, over Wi-Fi or USB\n• Works in Zoom, Meet, Teams, Discord, OBS and other apps\n• Your PC finds the phone automatically on the Wi-Fi network\n• Up to 1080p and 60 fps, with three quality levels\n• Keeps streaming with the screen off\n• Orientation, mirror image, flashlight and zoom\n• Requires the Mini CamCast program for Windows 11\n\nDownload the PC app here: "
       }
     }
   ]
