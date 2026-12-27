@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/ministore-1.1.0/MiniStore-1.1.0.apk",
-  "notes": "Nueva barra con Inicio, Categorías y Actualizaciones.\n\nTienda e información de las apps en español o inglés.\n\nCapturas más cómodas: desliza o usa las flechas.",
-  "notes_en": "New bar with Home, Categories and Updates.\n\nStore and app information in English or Spanish.\n\nEasier screenshots: swipe or use the arrows."
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/ministore-1.2.0/MiniStore-1.2.0.apk",
+  "notes": "Amplía las capturas con dos dedos o con dos toques.\n\nLee las novedades de cada actualización sin salir de Actualizaciones.\n\nLas novedades de cada app ahora tienen su propia pantalla.\n\nActiva o desactiva los avisos de versiones nuevas desde el menú.",
+  "notes_en": "Zoom in on screenshots with two fingers or a double tap.\n\nRead what's new in each update without leaving Updates.\n\nEach app's release notes now have their own screen.\n\nTurn new version notifications on or off from the menu."
 }
