@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/miniorquesta-1.1.0/MiniOrquesta-1.1.0.apk",
-  "notes": "20 canciones nuevas en Aprender: infantiles, mexicanas, populares y clásicas (31 en total).\n\n10 ritmos nuevos de batería: vals, polka norteña, bossa nova, reggaetón, bolero, swing, blues, samba, salsa y funk.\n\nBatería en modo práctica: los golpes que van juntos se tocan en cualquier orden, con menos de 150 ms entre ellos.\n\nRepetir un golpe que ya diste en el mismo paso ahora cuenta como error.\n\nEn piano, xilófono y arpa ya no cuenta como error apoyar el dedo en la nota anterior para deslizarte a las siguientes.\n\nEn el arpa, la cuerda donde apoyas el dedo ya no suena dos veces al empezar a deslizarlo.",
-  "notes_en": "20 new songs in Learn: children's, Mexican, popular and classical (31 in total).\n\n10 new drum rhythms: waltz, norteño polka, bossa nova, reggaeton, bolero, swing, blues, samba, salsa and funk.\n\nDrums in practice mode: hits that go together can be played in any order, less than 150 ms apart.\n\nRepeating a hit you already played in the same step now counts as a mistake.\n\nOn piano, xylophone and harp, resting your finger on the previous note to slide to the next ones no longer counts as a mistake.\n\nOn the harp, the string you rest your finger on no longer sounds twice when you start sliding."
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/miniorquesta-1.1.1/MiniOrquesta-1.1.1.apk",
+  "notes": "Glissando del piano más preciso: ya no se salta teclas al deslizar rápido ni salta entre dos teclas al apoyar el dedo en la raya.\n\nAl cambiar de octava con un dedo apoyado en el piano ya no suenan notas sueltas.\n\nEl mapa del piano ahora se arrastra desde donde lo agarras.\n\nLos botones de la práctica (Reproducir, Pausar, Escuchar, marcadores y velocidad) ya no cambian de tamaño.\n\nPantalla de inicio más limpia.",
+  "notes_en": "More precise piano glissando: it no longer skips keys when sliding fast or jumps between two keys when your finger rests on the line.\n\nChanging the octave with a finger resting on the piano no longer plays stray notes.\n\nThe piano map now drags from wherever you grab it.\n\nPractice buttons (Play, Pause, Listen, markers and speed) no longer change size.\n\nCleaner home screen."
 }
