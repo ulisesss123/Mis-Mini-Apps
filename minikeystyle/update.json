@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minikeystyle-1.0.2/MiniKeyStyle-1.0.2.apk",
-  "notes": "Se quitó la barra que tapaba la parte de arriba de las pantallas.\n\nEl teclado ya no se abre solo al entrar a la app.\n\nMejor ajuste a la barra de estado, la cámara y la barra de gestos o botones.\n\nLa barra de navegación bajo el teclado toma el color del teclado.",
-  "notes_en": "Removed the bar that covered the top of the screens.\n\nThe keyboard no longer opens by itself when you open the app.\n\nBetter fit around the status bar, camera and gesture or button bar.\n\nThe navigation bar below the keyboard now matches the keyboard color."
+  "versionCode": 4,
+  "versionName": "1.1.0",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minikeystyle-1.1.0/MiniKeyStyle-1.1.0.apk",
+  "notes": "Nuevo panel de emojis con categorías, recientes y búsqueda en español e inglés.\n\nTonos de piel: mantén pulsado un emoji para elegir el tono.\n\nEmoji Kitchen: combina dos emojis en un sticker y envíalo o cópialo.\n\nTecla de emojis en el teclado y botón en la barra de accesos rápidos.\n\nOpción para cargar una fuente propia (.ttf/.otf).\n\nLa vibración sigue el ajuste de vibración al tocar del sistema, como en Gboard.\n\nLa barra de accesos rápidos se actualiza al cambiar el orden.\n\nEl menú de ajustes usa todo el ancho en teléfonos.\n\nLa vista previa ya no mueve las opciones al cambiar el tamaño del teclado.\n\nLas teclas de números y símbolos funcionan en la vista previa.",
+  "notes_en": "New emoji panel with categories, recents and search in Spanish and English.\n\nSkin tones: long-press an emoji to pick a tone.\n\nEmoji Kitchen: mix two emojis into a sticker and send or copy it.\n\nEmoji key on the keyboard and a button in the quick-access bar.\n\nOption to load your own font (.ttf/.otf).\n\nVibration follows the system touch vibration setting, like Gboard.\n\nThe quick-access bar updates when you reorder it.\n\nThe settings menu uses the full width on phones.\n\nThe preview no longer moves the options when you change the keyboard size.\n\nNumber and symbol keys work in the preview."
 }
