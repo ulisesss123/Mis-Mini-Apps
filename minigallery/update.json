@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.1.1",
-  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minigallery-1.1.1/MiniGallery-1.1.1.apk",
-  "notes": "Las etiquetas de la búsqueda inteligente y las novedades se muestran en el idioma de la app.",
-  "notes_en": "Smart search labels and update notes are shown in the app's language."
+  "versionCode": 16,
+  "versionName": "1.1.2",
+  "apk": "https://github.com/ulisesss123/Mis-Mini-Apps/releases/download/minigallery-1.1.2/MiniGallery-1.1.2.apk",
+  "notes": "El aviso con \"Deshacer\" se quita más rápido.",
+  "notes_en": "The \"Undo\" notice now goes away sooner."
 }
